@@ -1,3 +1,11 @@
+.DS_Store
+.utmp/
+oneTopEscApeee_BurstDebugInformation_DoNotShip/
+Library/
+Temp/
+Logs/
+Obj/
+Build/
 [Ll]ibrary/
 [Tt]emp/
 [Oo]bj/
